@@ -1,15 +1,21 @@
 {
   "files": {
-    "main.css": "/textutils/static/css/main.f855e6bc.css",
-    "main.js": "/textutils/static/js/main.d8c68aad.js",
-    "static/js/453.96453769.chunk.js": "/textutils/static/js/453.96453769.chunk.js",
-    "index.html": "/textutils/index.html",
-    "main.f855e6bc.css.map": "/textutils/static/css/main.f855e6bc.css.map",
-    "main.d8c68aad.js.map": "/textutils/static/js/main.d8c68aad.js.map",
-    "453.96453769.chunk.js.map": "/textutils/static/js/453.96453769.chunk.js.map"
+    "main.css": "/Textify/static/css/main.f855e6bc.css",
+    "main.js": "/Textify/static/js/main.b5f072b8.js",
+    "static/js/239.d9f5cc2e.chunk.js": "/Textify/static/js/239.d9f5cc2e.chunk.js",
+    "static/js/977.b6c2e695.chunk.js": "/Textify/static/js/977.b6c2e695.chunk.js",
+    "static/js/732.c08b035b.chunk.js": "/Textify/static/js/732.c08b035b.chunk.js",
+    "static/js/453.453f2ef2.chunk.js": "/Textify/static/js/453.453f2ef2.chunk.js",
+    "index.html": "/Textify/index.html",
+    "main.f855e6bc.css.map": "/Textify/static/css/main.f855e6bc.css.map",
+    "main.b5f072b8.js.map": "/Textify/static/js/main.b5f072b8.js.map",
+    "239.d9f5cc2e.chunk.js.map": "/Textify/static/js/239.d9f5cc2e.chunk.js.map",
+    "977.b6c2e695.chunk.js.map": "/Textify/static/js/977.b6c2e695.chunk.js.map",
+    "732.c08b035b.chunk.js.map": "/Textify/static/js/732.c08b035b.chunk.js.map",
+    "453.453f2ef2.chunk.js.map": "/Textify/static/js/453.453f2ef2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.d8c68aad.js"
+    "static/js/main.b5f072b8.js"
   ]
 }
